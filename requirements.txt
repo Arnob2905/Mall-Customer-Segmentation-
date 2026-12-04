@@ -1,0 +1,1 @@
+pandas\nnumpy\nmatplotlib\nseaborn\nscikit-learn==1.4.0\nscipy\n
